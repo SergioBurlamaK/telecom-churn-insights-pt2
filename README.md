@@ -2,7 +2,7 @@
 
 Este projeto analisa os dados de clientes de uma empresa de telecomunicações, identificando fatores que levam ao churn (cancelamento de serviço) e desenvolvendo modelos preditivos para antecipar quais clientes têm maior probabilidade de cancelar. O foco está na interpretação dos resultados e aplicação de estratégias para retenção.
 
-## 📊 Visão Geral do Projeto
+## Visão Geral do Projeto
 
 O fluxo do projeto está dividido em etapas clássicas de Machine Learning, com explicações práticas de cada passo:
 
@@ -14,7 +14,7 @@ O fluxo do projeto está dividido em etapas clássicas de Machine Learning, com 
 6. **Modelagem Preditiva**: Treinamento, avaliação e comparação de modelos de Regressão Logística e Random Forest, detalhando métricas de acurácia, F1-score e ROC AUC.
 7. **Conclusão e Estratégias de Retenção**: Interpretação dos principais fatores para churn e sugestões para retenção de clientes.
 
-## 🚀 Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 - Python (Google Colab)
 - Pandas
@@ -23,7 +23,7 @@ O fluxo do projeto está dividido em etapas clássicas de Machine Learning, com 
 - Matplotlib
 - Scikit-learn
 
-## ⚙️ Como Executar o Projeto
+## Como Executar o Projeto
 
 1. **Clone o Repositório:**
     ```
@@ -46,7 +46,7 @@ O fluxo do projeto está dividido em etapas clássicas de Machine Learning, com 
         - EDA: Visualiza distribuíções, correlações, heatmaps e VIF.
         - Modelagem: Balanceamento (SMOTE), split dos dados, normalização/padronização, treinamento e avaliação dos modelos.
 
-## 📌 Etapas Detalhadas
+## Etapas Detalhadas
 
 ### １．Extração
 - Montagem do Google Drive e leitura do arquivo CSV.
@@ -82,17 +82,17 @@ O fluxo do projeto está dividido em etapas clássicas de Machine Learning, com 
 - Monitoramento de métodos de pagamento.
 - Programas de fidelidade para clientes antigos.
 
-## 🤝 Contribuição
+## Contribuição
 
 Sinta-se à vontade para fazer fork, sugerir melhorias, relatar problemas ou propor novas ideias.
 
-## 👨‍💻 Autor
+## Autor
 
 |  |  |
 |--|--|
-| ✨ **Nome** | Sergio Burlamaqui |
-| 📌 **GitHub** | [![GitHub](https://img.shields.io/badge/-SergioBurlamaK-181717?style=flat&logo=github&logoColor=white)](https://github.com/SergioBurlamaK) |
-| 📧 **E-mail** | [![Outlook](https://img.shields.io/badge/-sergio_o.b_junior@hotmail.com-0078D4?style=flat&logo=microsoft-outlook&logoColor=white)](mailto:sergio_o.b_junior@hotmail.com) |
-| 💼 **LinkedIn** | [![LinkedIn](https://img.shields.io/badge/-Sergio_Burlamaqui-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergioburlamaqui/) |
+| **Nome** | Sergio Burlamaqui |
+| **GitHub** | [![GitHub](https://img.shields.io/badge/-SergioBurlamaK-181717?style=flat&logo=github&logoColor=white)](https://github.com/SergioBurlamaK) |
+| **E-mail** | [![Outlook](https://img.shields.io/badge/-sergio_o.b_junior@hotmail.com-0078D4?style=flat&logo=microsoft-outlook&logoColor=white)](mailto:sergio_o.b_junior@hotmail.com) |
+| **LinkedIn** | [![LinkedIn](https://img.shields.io/badge/-Sergio_Burlamaqui-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergioburlamaqui/) |
 
 ---
